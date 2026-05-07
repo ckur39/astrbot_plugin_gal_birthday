@@ -1,0 +1,15 @@
+name: astrbot_plugin_gal_birthday
+display_name: Galgame角色生日查询
+desc: 查询 Galgame 角色生日，支持今日生日、指定日期、指定角色、罗马音搜索和图片展示。
+
+version: v2.0.0
+author: ckur39
+repo: https://github.com/ckur39/repo
+social_link: https://github.com/ckur39
+
+tags:
+  - Galgame
+  - 角色查询
+
+support_platforms:
+  - aiocqhttp
