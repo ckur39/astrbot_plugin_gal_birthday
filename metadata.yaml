@@ -4,7 +4,7 @@ desc: 查询 Galgame 角色生日，支持今日生日、指定日期、指定�
 
 version: v2.0.0
 author: ckur39
-repo: https://github.com/ckur39/repo
+repo: https://github.com/ckur39/astrbot_plugin_gal_birthday
 social_link: https://github.com/ckur39
 
 tags:
